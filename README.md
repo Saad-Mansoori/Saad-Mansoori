@@ -60,12 +60,12 @@
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <img src="screenshots/jarvis.png" alt="Jarvis AI Assistant" width="100%" />
+      <img src="screenshots/Jarvi AI Assistant Dashboard.png" alt="Jarvis AI Assistant" width="100%" />
       <br /><a href="https://github.com/Saad-Mansoori/jarvis-ai-assistant"><b>Jarvis AI Assistant</b></a> 🤖 AI
       <br /><sub>AI assistant project.</sub>
     </td>
     <td width="33%" valign="top">
-      <img src="screenshots/ridexa.png" alt="Ridexa" width="100%" />
+      <img src="screenshots/Ridexa-image.jpg" alt="Ridexa" width="100%" />
       <br /><a href="https://github.com/Saad-Mansoori/ridexa"><b>Ridexa</b></a>
       <br /><sub>Ridexa project.</sub>
     </td>
