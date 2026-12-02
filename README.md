@@ -1,5 +1,5 @@
 <p align="center">
-<img src="header-saad.svg?v=2" alt="Saad Mansoori, Full Stack Developer, AI Chatbot and Automation Engineer" width="100%" />
+<img src="header-saad.svg?v=3" alt="Saad Mansoori, Full Stack Developer, AI Chatbot and Automation Engineer" width="100%" />
 </p>
 
 <p align="center"><b>Full Stack Developer · AI Chatbot & Automation Engineer</b> · Workup Solutions</p>
