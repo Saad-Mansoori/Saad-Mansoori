@@ -52,18 +52,17 @@
       <br /><a href="https://github.com/Saad-Mansoori/nexaerp"><b>NexaERP</b></a> 🔓 Open source
       <br /><sub>Modular ERP for people operations: employees, attendance, leave and payroll in one TypeScript monorepo.</sub>
     </td>
-     <td width="33%" valign="top">
-      <img src="screenshots/Jarvi AI Assistant Dashboard.png" alt="Jarvis AI Assistant" width="100%" />
-      <br /><a href="https://github.com/Saad-Mansoori/jarvis-ai-assistant"><b>Jarvis AI Assistant</b></a> 🤖 AI
-      <br /><sub>AI assistant project.</sub>
-    </td>
-  </tr>
-  <tr>
-   
-     <td width="33%" valign="top">
+    <td width="33%" valign="top">
       <img src="screenshots/ems.png" alt="Employee Management System" width="100%" />
       <br /><b>Employee Management</b> 🟢 Live
       <br /><sub>Employee records and operations, built inside a CMS.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="screenshots/Jarvi AI Assistant Dashboard.png" alt="Jarvis AI Assistant" width="100%" />
+      <br /><a href="https://github.com/Saad-Mansoori/jarvis-ai-assistant"><b>Jarvis AI Assistant</b></a> 🤖 AI
+      <br /><sub>AI assistant project.</sub>
     </td>
     <td width="33%" valign="top">
       <img src="screenshots/Ridexa-image.jpg" alt="Ridexa" width="100%" />
