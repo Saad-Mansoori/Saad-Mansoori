@@ -27,7 +27,7 @@
   <tr>
     <td width="33%" valign="top">
       <img src="screenshots/Qalam.png.jpg" alt="Qalam" width="100%" />
-      <br /><b>Qalam</b> 🟢 Live
+      <br /><a href="https://YOUR-QALAM-URL"><b>Qalam</b></a> 🟢 Live🟢 Live
       <br /><sub>Research paper publication platform.</sub>
     </td>
     <td width="33%" valign="top">
