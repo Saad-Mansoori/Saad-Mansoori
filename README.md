@@ -1,42 +1,43 @@
 <p align="center">
-  <img src="header-saad.svg" alt="Saad Mansoori, Full Stack Developer, AI Chatbot and Automation Engineer" />
+  <img src="header-saad.svg" alt="Saad Mansoori, Full Stack Developer, AI Chatbot and Automation Engineer" width="100%" />
 </p>
-
-<h1 align="center">Saad Mansoori</h1>
 
 <p align="center"><b>Full Stack Developer · AI Chatbot & Automation Engineer</b> · Workup Solutions</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Workup_Solutions-Developer-7c3aed?style=flat-square" />
-  <img src="https://img.shields.io/badge/Email-saadmansoori015@gmail.com-22d3ee?style=flat-square&logo=gmail&logoColor=white" />
-  <img src="https://img.shields.io/badge/7_systems-shipped-7c3aed?style=flat-square" />
+  <a href="https://workupsolutions.com"><img src="https://img.shields.io/badge/Workup_Solutions-Developer-7c3aed?style=flat-square" alt="Workup Solutions" /></a>
+  <a href="mailto:saadmansoori015@gmail.com"><img src="https://img.shields.io/badge/Email-saadmansoori015@gmail.com-22d3ee?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/saad-mansoori"><img src="https://img.shields.io/badge/LinkedIn-saad--mansoori-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/7_systems-shipped-7c3aed?style=flat-square" alt="7 systems shipped" />
+  <img src="https://img.shields.io/badge/Karachi-Pakistan-16a34a?style=flat-square" alt="Karachi, Pakistan" />
 </p>
 
-**What I build:** full stack web platforms (CMS, attendance and employee management) AI chatbots that sit inside real products, and automation workflows, using React, Next.js, Node.js and MongoDB. Based in Karachi, Pakistan.
+**What I build:** full stack web platforms (CMS, attendance and employee management), AI chatbots that sit inside real products, and automation workflows, using React, Next.js, Node.js and MongoDB. Based in Karachi, Pakistan.
 
 ## 🧬 What I do
 
 - 🏛 **Management systems:** attendance (AMS) and employee management (EMS), built inside a CMS
 - 📚 **Research publishing:** Qalam, a platform for research papers
 - 🤖 **AI chatbots:** embedded in school, government and university products, including bilingual (EN/UR) support
+- ⚙️ **Automation:** n8n workflows that remove repetitive manual work
 
 ## 🖼 Featured systems
 
 <table>
-    <tr>
-   <td width="33%" valign="top">
+  <tr>
+    <td width="33%" valign="top">
       <img src="screenshots/Qalam.png.jpg" alt="Qalam" width="100%" />
       <br /><b>Qalam</b> 🟢 Live
       <br /><sub>Research paper publication platform.</sub>
     </td>
     <td width="33%" valign="top">
       <img src="screenshots/bilingual-chatbot.png.jpg" alt="Bilingual AI Chatbot Widget" width="100%" />
-      <br /><a href="https://github.com/Saad-Mansoori/Bilingual-Ai-Chatbot"><b>Bilingual AI Chatbot</b></a> 🟢 Open source
+      <br /><a href="https://github.com/Saad-Mansoori/Bilingual-Ai-Chatbot"><b>Bilingual AI Chatbot</b></a> 🔓 Open source
       <br /><sub>Embeddable English / Urdu chatbot with full RTL, fuzzy FAQ search and optional Gemini or Groq. Deploys free on Vercel.</sub>
     </td>
     <td width="33%" valign="top">
       <img src="screenshots/AMS-CMS.png.jpg" alt="Attendance Management System" width="100%" />
-      <br /><a href="https://github.com/Saad-Mansoori/Attendance-Management-System"><b>Attendance System</b></a> 🟢 Live
+      <br /><a href="https://github.com/Saad-Mansoori/Attendance-Managment-System-"><b>Attendance System</b></a> 🟢 Live
       <br /><sub>Staff attendance for a university CMS: dashboard, holiday-aware calendar, monthly reports and biometric sync.</sub>
     </td>
   </tr>
@@ -46,9 +47,9 @@
       <br /><a href="https://github.com/Saad-Mansoori/juw-ipe-website"><b>JUW IPE Admin Panel</b></a> 🟢 Live
       <br /><sub>Course catalog, admissions and news for Jinnah University for Women, with a bilingual chatbot.</sub>
     </td>
-     <td width="33%" valign="top">
+    <td width="33%" valign="top">
       <img src="screenshots/NEXAERP Business Dashboard Overview.png" alt="NexaERP" width="100%" />
-      <br /><a href="https://github.com/Saad-Mansoori/nexaerp"><b>NexaERP</b></a> 🟢 Open source
+      <br /><a href="https://github.com/Saad-Mansoori/nexaerp"><b>NexaERP</b></a> 🔓 Open source
       <br /><sub>Modular ERP for people operations: employees, attendance, leave and payroll in one TypeScript monorepo.</sub>
     </td>
     <td width="33%" valign="top">
@@ -59,8 +60,9 @@
   </tr>
 </table>
 
-
-## ⚡ Systems
+<details>
+<summary><b>⚡ All 7 shipped systems</b></summary>
+<br />
 
 | System | What it does | Status |
 |---|---|---|
@@ -69,9 +71,10 @@
 | **Qalam** | Research paper publication platform | 🟢 Live |
 | **TIIA: Brazil schooling system** | School management platform with an AI chatbot | 🟢 Live |
 | **TIIA: Brazil government project** | Government platform with an AI chatbot | 🟢 Live |
-| **[JUW IPE Admin Portal/website](https://github.com/Saad-Mansoori/juw-ipe-website)** | Jinnah University for Women IPE site, courses, admissions, bilingual chatbot | 🟢 Live |
+| **[JUW IPE Admin Portal / website](https://github.com/Saad-Mansoori/juw-ipe-website)** | Jinnah University for Women IPE site: courses, admissions, bilingual chatbot | 🟢 Live |
 | **JUW homepage chatbot** | Chatbot on the university homepage | 🟢 Live |
 
+</details>
 
 ## 🗺 The ecosystem
 
@@ -146,12 +149,6 @@ flowchart LR
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saad-Mansoori/Saad-Mansoori/output/github-snake-dark.svg" />
   <img alt="snake eating the contribution graph" src="https://raw.githubusercontent.com/Saad-Mansoori/Saad-Mansoori/output/github-snake.svg" />
 </picture>
-
----
-
-📫 **saadmansoori015@gmail.com**
-
----
 
 ---
 
