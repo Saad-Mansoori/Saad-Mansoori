@@ -60,6 +60,14 @@
   </tr>
 </table>
 
+## 🚀 More projects
+
+| Project | What it is |
+|---|---|
+| [**Jarvis AI Assistant**](https://github.com/Saad-Mansoori/jarvis-ai-assistant) | AI assistant project |
+| [**Ridexa**](https://github.com/Saad-Mansoori/ridexa) | Ridexa project |
+| [**WoBra-s**](https://github.com/Saad-Mansoori/WoBra-s) | WoBra-s project |
+
 <details>
 <summary><b>⚡ All 7 shipped systems</b></summary>
 <br />
