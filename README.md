@@ -53,43 +53,48 @@
       <br /><sub>Modular ERP for people operations: employees, attendance, leave and payroll in one TypeScript monorepo.</sub>
     </td>
     <td width="33%" valign="top">
-      <img src="screenshots/ems.png" alt="Employee Management System" width="100%" />
-      <br /><b>Employee Management</b> 🟢 Live
-      <br /><sub>Employee records and operations, built inside a CMS.</sub>
+      <img src="screenshots/jarvis.png" alt="Jarvis AI Assistant" width="100%" />
+      <br /><a href="https://github.com/Saad-Mansoori/jarvis-ai-assistant"><b>Jarvis AI Assistant</b></a> 🤖 AI
+      <br /><sub>AI assistant project.</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <img src="screenshots/Jarvi AI Assistant Dashboard.png" alt="Jarvis AI Assistant" width="100%" />
-      <br /><a href="https://github.com/Saad-Mansoori/jarvis-ai-assistant"><b>Jarvis AI Assistant</b></a> 🤖 AI
-      <br /><sub>AI assistant project.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="screenshots/Ridexa-image.jpg" alt="Ridexa" width="100%" />
-      <br /><a href="https://github.com/Saad-Mansoori/ridexa"><b>Ridexa</b></a>
+      <img src="screenshots/ridexa.png" alt="Ridexa" width="100%" />
+      <br /><a href="https://github.com/Saad-Mansoori/ridexa"><b>Ridexa</b></a> 
       <br /><sub>Ridexa project.</sub>
     </td>
     <td width="33%" valign="top">
+      <img src="screenshots/ems.png" alt="Employee Management System" width="100%" />
+      <br /><b>Employee Management</b> 🟢 Live
+      <br /><sub>Employee records and operations, built inside a CMS.</sub>
+    </td>
+    <td width="33%" valign="top">
       <img src="screenshots/wobras.png" alt="WoBra-s" width="100%" />
-      <br /><a href="https://github.com/Saad-Mansoori/WoBra-s"><b>WoBra-s</b></a>
+      <br /><a href="https://github.com/Saad-Mansoori/WoBra-s"><b>WoBra-s</b></a> 
       <br /><sub>WoBra-s project.</sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>⚡ All 7 shipped systems</b></summary>
+<summary><b>⚡ All systems & projects</b></summary>
 <br />
 
 | System | What it does | Status |
 |---|---|---|
-| **AMS**: Attendance Management System | Attendance tracking, built inside a CMS | 🟢 Live |
+| **[AMS](https://github.com/Saad-Mansoori/Attendance-Managment-System-)**: Attendance Management System | Attendance tracking, built inside a CMS | 🟢 Live |
 | **EMS**: Employee Management System | Employee records and operations, built inside a CMS | 🟢 Live |
-| **Qalam** | Research paper publication platform | 🟢 Live |
+| **[Qalam](https://github.com/Saad-Mansoori/qalam-publication)** | Research paper publication platform | 🟢 Live |
 | **TIIA: Brazil schooling system** | School management platform with an AI chatbot | 🟢 Live |
 | **TIIA: Brazil government project** | Government platform with an AI chatbot | 🟢 Live |
 | **[JUW IPE Admin Portal / website](https://github.com/Saad-Mansoori/juw-ipe-website)** | Jinnah University for Women IPE site: courses, admissions, bilingual chatbot | 🟢 Live |
 | **JUW homepage chatbot** | Chatbot on the university homepage | 🟢 Live |
+| **[Bilingual AI Chatbot](https://github.com/Saad-Mansoori/Bilingual-Ai-Chatbot)** | Embeddable English / Urdu chatbot widget with RTL and fuzzy FAQ search | 🔓 Open source |
+| **[NexaERP](https://github.com/Saad-Mansoori/nexaerp)** | Modular ERP for employees, attendance, leave and payroll | 🔓 Open source |
+| **[Jarvis AI Assistant](https://github.com/Saad-Mansoori/jarvis-ai-assistant)** | AI assistant project | 📦 Project |
+| **[Ridexa](https://github.com/Saad-Mansoori/ridexa)** | Ridexa project | 📦 Project |
+| **[WoBra-s](https://github.com/Saad-Mansoori/WoBra-s)** | WoBra-s project | 📦 Project |
 
 </details>
 
@@ -100,21 +105,29 @@ flowchart LR
   subgraph MGMT["🏛 Management systems"]
     AMS["AMS · Attendance"]
     EMS["EMS · Employees"]
+    NEXA["NexaERP"]
   end
 
   subgraph RES["📚 Research publishing"]
     QALAM["Qalam"]
   end
 
-  subgraph BOTS["🤖 AI chatbots"]
+  subgraph BOTS["🤖 AI chatbots & assistants"]
     TS["TIIA · Brazil schooling"]
     TG["TIIA · Brazil government"]
     JUW["JUW · homepage + IPE site"]
     IPE["IPE application"]
+    WIDGET["Bilingual chatbot widget"]
+    JARVIS["Jarvis AI assistant"]
   end
 
   subgraph AUTO["⚙️ Automation"]
     N8N["n8n workflows"]
+  end
+
+  subgraph WEB["🌐 Web projects"]
+    RIDEXA["Ridexa"]
+    WOBRAS["WoBra-s"]
   end
 
   DB[("MongoDB · Supabase")]
