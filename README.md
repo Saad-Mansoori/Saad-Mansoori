@@ -47,7 +47,7 @@
       <br /><sub>Course catalog, admissions and news for Jinnah University for Women, with a bilingual chatbot.</sub>
     </td>
      <td width="33%" valign="top">
-      <img src="screenshots/nexaerp.png" alt="NexaERP" width="100%" />
+      <img src="screenshots/NEXAERP Business Dashboard Overview.png" alt="NexaERP" width="100%" />
       <br /><a href="https://github.com/Saad-Mansoori/nexaerp"><b>NexaERP</b></a> 🟢 Open source
       <br /><sub>Modular ERP for people operations: employees, attendance, leave and payroll in one TypeScript monorepo.</sub>
     </td>
