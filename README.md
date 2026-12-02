@@ -58,15 +58,24 @@
       <br /><sub>Employee records and operations, built inside a CMS.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="screenshots/jarvis.png" alt="Jarvis AI Assistant" width="100%" />
+      <br /><a href="https://github.com/Saad-Mansoori/jarvis-ai-assistant"><b>Jarvis AI Assistant</b></a> 🤖 AI
+      <br /><sub>AI assistant project.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="screenshots/ridexa.png" alt="Ridexa" width="100%" />
+      <br /><a href="https://github.com/Saad-Mansoori/ridexa"><b>Ridexa</b></a>
+      <br /><sub>Ridexa project.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="screenshots/wobras.png" alt="WoBra-s" width="100%" />
+      <br /><a href="https://github.com/Saad-Mansoori/WoBra-s"><b>WoBra-s</b></a>
+      <br /><sub>WoBra-s project.</sub>
+    </td>
+  </tr>
 </table>
-
-## 🚀 More projects
-
-| Project | What it is |
-|---|---|
-| [**Jarvis AI Assistant**](https://github.com/Saad-Mansoori/jarvis-ai-assistant) | AI assistant project |
-| [**Ridexa**](https://github.com/Saad-Mansoori/ridexa) | Ridexa project |
-| [**WoBra-s**](https://github.com/Saad-Mansoori/WoBra-s) | WoBra-s project |
 
 <details>
 <summary><b>⚡ All 7 shipped systems</b></summary>
