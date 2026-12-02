@@ -1,5 +1,5 @@
 <p align="center">
-<img src="header-saad.svg?v=3" alt="Saad Mansoori, Full Stack Developer, AI Chatbot and Automation Engineer" width="100%" />
+  <img src="header-saad.svg?v=3" alt="Saad Mansoori, Full Stack Developer, AI Chatbot and Automation Engineer" width="100%" />
 </p>
 
 <p align="center"><b>Full Stack Developer · AI Chatbot & Automation Engineer</b> · Workup Solutions</p>
@@ -101,34 +101,12 @@
 ## 🗺 The ecosystem
 
 ```mermaid
-flowchart LR
-  subgraph MGMT["🏛 Management systems"]
-    AMS["AMS · Attendance"]
-    EMS["EMS · Employees"]
-    NEXA["NexaERP"]
-  end
-
-  subgraph RES["📚 Research publishing"]
-    QALAM["Qalam"]
-  end
-
-  subgraph BOTS["🤖 AI chatbots & assistants"]
-    TS["TIIA · Brazil schooling"]
-    TG["TIIA · Brazil government"]
-    JUW["JUW · homepage + IPE site"]
-    IPE["IPE application"]
-    WIDGET["Bilingual chatbot widget"]
-    JARVIS["Jarvis AI assistant"]
-  end
-
-  subgraph AUTO["⚙️ Automation"]
-    N8N["n8n workflows"]
-  end
-
-  subgraph WEB["🌐 Web projects"]
-    RIDEXA["Ridexa"]
-    WOBRAS["WoBra-s"]
-  end
+flowchart TB
+  MGMT["🏛 Management systems<br/>AMS · EMS · NexaERP"]
+  RES["📚 Research publishing<br/>Qalam"]
+  BOTS["🤖 AI chatbots & assistants<br/>TIIA · JUW · IPE<br/>Chatbot widget · Jarvis"]
+  AUTO["⚙️ Automation<br/>n8n workflows"]
+  WEB["🌐 Web projects<br/>Ridexa · WoBra-s"]
 
   DB[("MongoDB · Supabase")]
   DASH["Next.js · React dashboards"]
@@ -138,6 +116,11 @@ flowchart LR
   BOTS --> DB
   AUTO --> DB
   DB -.-> DASH
+
+  classDef grp fill:#1e293b,stroke:#7c3aed,stroke-width:2px,color:#f1f5f9
+  classDef store fill:#0f172a,stroke:#22d3ee,stroke-width:2px,color:#f1f5f9
+  class MGMT,RES,BOTS,AUTO,WEB grp
+  class DB,DASH store
 ```
 
 ## 🛠 Arsenal
